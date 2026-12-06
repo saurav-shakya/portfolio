@@ -48,6 +48,11 @@ a { color: inherit; }
 
 main { display: flex; flex-direction: column; gap: 40px; }
 
+/* Footer */
+.site-footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid var(--border); text-align: center; }
+.site-footer p { font-size: 15px; font-style: italic; line-height: 1.6; color: var(--faint); text-wrap: balance; }
+.site-footer span { font-style: normal; white-space: nowrap; }
+
 section { display: flex; flex-direction: column; gap: 12px; scroll-margin-top: 48px; }
 
 h2 { font-size: 22px; font-weight: 600; line-height: 1.4; letter-spacing: -0.01em; }
