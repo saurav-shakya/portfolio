@@ -1,7 +1,11 @@
 // Christmas background: three designs drawn on one canvas behind the page.
-// Preview with ?xmas=1 (Winter Wonderland), ?xmas=2 (Santa's Night) or ?xmas=3 (Deck the Halls).
+// Santa's Night (design 2) shows automatically Dec 25-27 in the visitor's local time.
+// Preview any design with ?xmas=1 (Winter Wonderland), ?xmas=2 (Santa's Night) or ?xmas=3 (Deck the Halls).
 (() => {
-  const design = Number(new URLSearchParams(location.search).get('xmas'));
+  const now = new Date();
+  const season = now.getMonth() === 11 && now.getDate() >= 25 && now.getDate() <= 27;
+  const param = new URLSearchParams(location.search).get('xmas');
+  const design = param !== null ? Number(param) : season ? 2 : 0;
   if (![1, 2, 3].includes(design)) return;
 
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
