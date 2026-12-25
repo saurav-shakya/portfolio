@@ -270,3 +270,4 @@ html.dark .icon-sun { display: block; }
 
 /* Christmas background (christmas.js) */
 .xmas-bg { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: -1; pointer-events: none; }
+.xmas-greet { margin-top: 10px; white-space: nowrap; align-self: flex-start; width: fit-content; font-size: 14px; color: var(--fg); padding: 3px 10px; border-radius: 999px; border: 1px solid var(--border); background: color-mix(in srgb, var(--bg) 70%, transparent); }
