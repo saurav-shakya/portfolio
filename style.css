@@ -267,3 +267,6 @@ html.dark .icon-sun { display: block; }
 .loc { display: inline-flex; align-items: center; gap: 5px; margin-top: 4px; color: var(--muted); }
 .age { white-space: nowrap; }
 @media (max-width: 380px) { .age { font-size: 14px; } }
+
+/* Christmas background (christmas.js) */
+.xmas-bg { position: fixed; inset: 0; width: 100vw; height: 100vh; z-index: -1; pointer-events: none; }
